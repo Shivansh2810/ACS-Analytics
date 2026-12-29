@@ -1,0 +1,5 @@
+/* Global styles live in src/index.css (the Vite entry point required for
+   Tailwind's @source content-scanning to resolve correctly). This file is
+   kept for the requested styles/ folder structure and re-exports the same
+   styles when imported directly. */
+@import "../index.css";
